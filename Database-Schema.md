@@ -1,0 +1,106 @@
+Schema for PostgreSQL using Sequelize ORM
+
+## `Users`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|string|not null, indexed, primary key|
+|`first_name`|string(20)|not null|
+|`last_name`|string(20)|not null|
+|`email`|string(255)|not null, unique|
+|`usename`|text|not null|
+|`hashedPassword`|binary|not null|
+|`username`|string(20)|not null, unique|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+
+## `Campaigns`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null|
+|`title` |string(50)|not null|
+|`description` |textarea|not null|
+|`media_url` |string(255)|not null|
+|`categoryId`|integer|not null|
+|`account_type` |string(20)|not null|
+|`goal_amount` |integer|not null|
+|`location` |string(20)|not null|
+|`duration` |datetime|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `belongsTo` `users` association
+* Sequelize `belongsTo` `categories` association
+
+## `Contributions`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null|
+|`campaignId`|integer|not null|
+|`rewardId`|integer|not null|
+|`type`|string(20)|not null|
+|`amount`|integer|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+
+* Sequelize `belongsTo` `users` association 
+* Sequelize `belongsTo` `campaigns`association
+* Sequelize `hasMany` `rewards`association
+
+
+## `Rewards`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null|
+|`type`|string(20)|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `belongsTo` `users` association 
+
+
+## `Categories`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`type`|string(20)|not null|
+
+
+## `follows`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null|
+|`campaignId`|integer|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `belongsTo` `users` association
+* Sequelize `hasMany` `campaigns` association
+
+
+
+## `bankAccounts`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`userId`|integer|not null|
+|`bank_name`|string(20)|not null|
+|`bank_location`|string(20)|not null|
+|`rounting_number`|integer|not null|
+|`account_number`|integer|not null|
+|`createdAt`|datetime|not null|
+|`updatedAt`|datetime|not null|
+
+* Sequelize `belongsTo` `users` association 
