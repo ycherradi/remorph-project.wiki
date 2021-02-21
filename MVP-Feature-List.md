@@ -6,7 +6,7 @@ _Minimum Viable Product Feature List_
 ## 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating and viewing Tasks)
+* Users can't use certain features without logging in (creating and contributing to campaigns)
 ## 3. Campaigns
 * at top of all pages, navbar with link to home, searchbar, explore by campaign category select, start a campaign, profile
 * display campaigns
