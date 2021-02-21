@@ -31,6 +31,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`categoryId`|integer|not null|
 |`account_type` |string(20)|not null|
 |`goal_amount` |integer|not null|
+|`amount_generated` |integer|not null|
 |`location` |string(20)|not null|
 |`duration` |datetime|not null|
 |`createdAt`|datetime|not null|
