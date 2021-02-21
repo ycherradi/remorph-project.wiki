@@ -1,0 +1,1 @@
+The ReMorph API is organized around REST.
