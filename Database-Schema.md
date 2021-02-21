@@ -1,5 +1,9 @@
 Schema for PostgreSQL using Sequelize ORM
 
+
+[[/wiki-images/remorph_app.jpg|ALT TEXT]]
+
+
 ## `Users`
 
 |**column name**|**data type**|**details**|
