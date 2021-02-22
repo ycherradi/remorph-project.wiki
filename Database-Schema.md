@@ -39,6 +39,7 @@ Schema for PostgreSQL using Sequelize ORM
 
 * Sequelize `belongsTo` `users` association
 * Sequelize `belongsTo` `categories` association
+* Sequelize `belongsTo` `Locations` association
 
 ## `Contributions`
 
