@@ -49,7 +49,6 @@ Schema for PostgreSQL using Sequelize ORM
 |`userId`|integer|not null|
 |`campaignId`|integer|not null|
 |`rewardId`|integer|not null|
-|`type`|string(20)|not null|
 |`amount`|integer|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
@@ -67,7 +66,8 @@ Schema for PostgreSQL using Sequelize ORM
 |`id`|integer|not null, primary key|
 |`userId`|integer|not null|
 |`campaignId`|integer|not null|
-|`type`|string(20)|not null|
+|`name`|string(30)|not null|
+|`description`|Text|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -119,3 +119,4 @@ Schema for PostgreSQL using Sequelize ORM
 |`updatedAt`|datetime|not null|
 
 * Sequelize `belongsTo` `users` association 
+* To be implemented in the future as bonus feature
