@@ -65,11 +65,13 @@ Schema for PostgreSQL using Sequelize ORM
 |-|-|-|
 |`id`|integer|not null, primary key|
 |`userId`|integer|not null|
+|`campaignId`|integer|not null|
 |`type`|string(20)|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
 * Sequelize `belongsTo` `users` association 
+* Sequelize `belongsTo` `campaigns` association
 
 
 ## `Categories`
