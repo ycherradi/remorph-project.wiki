@@ -9,12 +9,11 @@ Schema for PostgreSQL using Sequelize ORM
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|string|not null, indexed, primary key|
-|`first_name`|string(20)|not null|
-|`last_name`|string(20)|not null|
+|`first_name`|string(30)|not null|
+|`last_name`|string(30)|not null|
 |`email`|string(255)|not null, unique|
-|`usename`|text|not null|
+|`username`|string(30)|not null, unique|
 |`hashedPassword`|binary|not null|
-|`username`|string(20)|not null, unique|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
 
@@ -32,7 +31,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`account_type` |string(20)|not null|
 |`goal_amount` |integer|not null|
 |`amount_generated` |integer|not null|
-|`location` |string(20)|not null|
+|`location` |string(30)|not null|
 |`duration` |datetime|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
