@@ -1,5 +1,5 @@
 Welcome to the ReMORPH wiki!
-Remorph, an [indiegogo](https://www.indiegogo.com/) clone, is an app designed to introduce new concepts and campaign them for funding.
+ReMORPH, an [indiegogo](https://www.indiegogo.com/) clone, is an app designed to introduce new concepts and campaign them for funding.
 
 ## [Feature List](./MVP-Feature-List)
 List of features needed for the minimum viable product (MVP).
