@@ -29,7 +29,6 @@ Schema for PostgreSQL using Sequelize ORM
 |`media_url` |string(255)|not null|
 |`categoryId`|integer|not null|
 |`locationId`|integer|not null|
-|`account_type` |string(20)|not null|
 |`goal_amount` |integer|not null|
 |`amount_generated` |integer|not null|
 |`location` |string(30)|not null|
