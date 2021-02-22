@@ -31,7 +31,6 @@ Schema for PostgreSQL using Sequelize ORM
 |`locationId`|integer|not null|
 |`goal_amount` |integer|not null|
 |`amount_generated` |integer|not null|
-|`location` |string(30)|not null|
 |`duration` |datetime|not null|
 |`createdAt`|datetime|not null|
 |`updatedAt`|datetime|not null|
