@@ -28,6 +28,7 @@ Schema for PostgreSQL using Sequelize ORM
 |`description` |textarea|not null|
 |`media_url` |string(255)|not null|
 |`categoryId`|integer|not null|
+|`locationId`|integer|not null|
 |`account_type` |string(20)|not null|
 |`goal_amount` |integer|not null|
 |`amount_generated` |integer|not null|
@@ -78,7 +79,14 @@ Schema for PostgreSQL using Sequelize ORM
 |**column name**|**data type**|**details**|
 |-|-|-|
 |`id`|integer|not null, primary key|
-|`type`|string(20)|not null|
+|`name`|string(30)|not null|
+
+## `Locations`
+
+|**column name**|**data type**|**details**|
+|-|-|-|
+|`id`|integer|not null, primary key|
+|`name`|string(30)|not null|
 
 
 ## `follows`
